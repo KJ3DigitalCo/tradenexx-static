@@ -118,13 +118,11 @@
 <a class="order-form__cta" style="display:block;text-align:center;text-decoration:none" href="https://m.me/j/umRzG7g_LtTNOBvZ" target="_blank" rel="noopener">Join the group chat to confirm payment</a>
 <p style="text-align:center;margin:6px 0 0;font-size:12px;opacity:.75">Fastest way: send your screenshot in our group chat and we confirm your seat there.</p>
 <a class="order-form__cta" style="display:block;text-align:center;text-decoration:none" href="https://m.me/tradenexx" target="_blank" rel="noopener">I've paid: send my screenshot</a>
-<p style="text-align:center;margin:6px 0 0;font-size:12px;opacity:.75">Can't open the group chat? Message us directly and send your screenshot here.</p>
-<button type="button" class="order-form__back" id="sf-back" style="margin-top:12px">Edit your details</button></div></form></div></div></div>
+<p style="text-align:center;margin:6px 0 0;font-size:12px;opacity:.75">Can't open the group chat? Message us directly and send your screenshot here.</p></div></form></div></div></div>
 <script>(function(){var T={"product": "webinar", "prefix": "TNX-W", "endpoint": "https://docs.google.com/forms/d/e/1FAIpQLScJTpPh0JxHpk6vJThUEXRQUFcjbcZCZPDi_rwF6C_zLRfVMw/formResponse", "fields": {"name": "entry.111817025", "email": "entry.1383634402", "mobile": "entry.807792033", "product": "entry.801241235", "ref": "entry.85631141", "price": "entry.1304411898", "at": "entry.653598797"}},f=document.getElementById('tnx-sform'),err=document.getElementById('sf-err'),b=f.querySelector('[type=submit]');
 function show(n){f.querySelectorAll('[data-p]').forEach(function(d){d.style.display=d.dataset.p==n?'':'none'});document.querySelectorAll('#order-form--static [data-s]').forEach(function(s){s.classList.toggle('order-form__step--active',s.dataset.s==n)})}
 function num(v){v=v.replace(/\D/g,'');if(v.indexOf('63')==0)v='0'+v.slice(2);if(v[0]=='9')v='0'+v;return v}
 function code(){var c='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',s='';for(var i=0;i<5;i++)s+=c[Math.floor(Math.random()*c.length)];return T.prefix+'-'+s}
-document.getElementById('sf-back').onclick=function(){show(1)};
 f.querySelector('[data-s="1"]')&&0;
 f.onsubmit=async function(e){e.preventDefault();err.textContent='';var d=Object.fromEntries(new FormData(f)),m=num(d.mobile||''),em=(d.email||'').trim().toLowerCase(),nm=(d.name||'').trim().replace(/\s+/g,' ');
 var bad=nm.split(' ').length<2?'Enter your first and last name.':!/^09\d{9}$/.test(m)?'Enter your 11-digit mobile number, like 09XX XXX XXXX.':!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(em)?'Enter a valid email address.':!d.slot?'Choose your schedule.':'';
